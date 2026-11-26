@@ -1,0 +1,1274 @@
+{
+ "demo": {
+  "tables": [
+   {
+    "source_id": "고객정보.csv#csv",
+    "target_table": "customers",
+    "columns": [
+     {
+      "column": "고객코드",
+      "target": "customer_code",
+      "confidence": 1.0,
+      "reason": "열 이름 규칙"
+     },
+     {
+      "column": "고객유형",
+      "target": "customer_type",
+      "confidence": 1.0,
+      "reason": "열 이름 규칙"
+     },
+     {
+      "column": "지역",
+      "target": "region",
+      "confidence": 1.0,
+      "reason": "열 이름 규칙"
+     }
+    ],
+    "question_columns": [],
+    "constants": [],
+    "note": "규칙 기반 제안"
+   },
+   {
+    "source_id": "기기.csv#csv",
+    "target_table": "devices",
+    "columns": [
+     {
+      "column": "기기ID",
+      "target": "device_id",
+      "confidence": 1.0,
+      "reason": "열 이름 규칙"
+     },
+     {
+      "column": "집계월",
+      "target": "period",
+      "confidence": 1.0,
+      "reason": "열 이름 규칙"
+     },
+     {
+      "column": "출력매수",
+      "target": "prints",
+      "confidence": 1.0,
+      "reason": "열 이름 규칙"
+     },
+     {
+      "column": "고객코드",
+      "target": "customer_code",
+      "confidence": 1.0,
+      "reason": "열 이름 규칙"
+     },
+     {
+      "column": "설치위치",
+      "target": "location",
+      "confidence": 1.0,
+      "reason": "열 이름 규칙"
+     }
+    ],
+    "question_columns": [],
+    "constants": [],
+    "note": "규칙 기반 제안"
+   },
+   {
+    "source_id": "수신동의.csv#csv",
+    "target_table": "consent",
+    "columns": [
+     {
+      "column": "고객코드",
+      "target": "customer_code",
+      "confidence": 1.0,
+      "reason": "열 이름 규칙"
+     },
+     {
+      "column": "수신동의",
+      "target": "consent",
+      "confidence": 1.0,
+      "reason": "열 이름 규칙"
+     }
+    ],
+    "question_columns": [],
+    "constants": [],
+    "note": "규칙 기반 제안"
+   },
+   {
+    "source_id": "영업메모.csv#csv",
+    "target_table": "sales_memos",
+    "columns": [
+     {
+      "column": "고객코드",
+      "target": "customer_code",
+      "confidence": 1.0,
+      "reason": "열 이름 규칙"
+     },
+     {
+      "column": "방문일",
+      "target": "memo_date",
+      "confidence": 1.0,
+      "reason": "열 이름 규칙"
+     },
+     {
+      "column": "메모내용",
+      "target": "content",
+      "confidence": 0.7,
+      "reason": "열 이름 규칙"
+     }
+    ],
+    "question_columns": [],
+    "constants": [],
+    "note": "규칙 기반 제안"
+   },
+   {
+    "source_id": "응답.csv#csv",
+    "target_table": "responses",
+    "columns": [
+     {
+      "column": "회차",
+      "target": "round",
+      "confidence": 1.0,
+      "reason": "열 이름 규칙"
+     },
+     {
+      "column": "문항ID",
+      "target": "question_id",
+      "confidence": 1.0,
+      "reason": "열 이름 규칙"
+     },
+     {
+      "column": "응답",
+      "target": "answer",
+      "confidence": 1.0,
+      "reason": "열 이름 규칙"
+     },
+     {
+      "column": "고객코드",
+      "target": "customer_code",
+      "confidence": 1.0,
+      "reason": "열 이름 규칙"
+     },
+     {
+      "column": "고객유형",
+      "target": "customer_type",
+      "confidence": 1.0,
+      "reason": "열 이름 규칙"
+     },
+     {
+      "column": "채널",
+      "target": "channel",
+      "confidence": 1.0,
+      "reason": "열 이름 규칙"
+     },
+     {
+      "column": "발송일시",
+      "target": "sent_at",
+      "confidence": 1.0,
+      "reason": "열 이름 규칙"
+     },
+     {
+      "column": "응답일시",
+      "target": "responded_at",
+      "confidence": 1.0,
+      "reason": "열 이름 규칙"
+     },
+     {
+      "column": "소요시간",
+      "target": "duration_sec",
+      "confidence": 1.0,
+      "reason": "열 이름 규칙"
+     }
+    ],
+    "question_columns": [],
+    "constants": [],
+    "note": "규칙 기반 제안"
+   },
+   {
+    "source_id": "주문.csv#csv",
+    "target_table": "orders",
+    "columns": [
+     {
+      "column": "고객번호",
+      "target": "customer_code",
+      "confidence": 1.0,
+      "reason": "열 이름 규칙"
+     },
+     {
+      "column": "주문일자",
+      "target": "order_date",
+      "confidence": 1.0,
+      "reason": "열 이름 규칙"
+     },
+     {
+      "column": "품목",
+      "target": "item",
+      "confidence": 1.0,
+      "reason": "열 이름 규칙"
+     },
+     {
+      "column": "수량",
+      "target": "quantity",
+      "confidence": 1.0,
+      "reason": "열 이름 규칙"
+     },
+     {
+      "column": "금액",
+      "target": "amount",
+      "confidence": 1.0,
+      "reason": "열 이름 규칙"
+     }
+    ],
+    "question_columns": [],
+    "constants": [],
+    "note": "규칙 기반 제안"
+   }
+  ]
+ },
+ "demo_j": {
+  "tables": [
+   {
+    "source_id": "고객정보.csv#csv",
+    "target_table": "customers",
+    "columns": [
+     {
+      "column": "고객코드",
+      "target": "customer_code",
+      "confidence": 1.0,
+      "reason": "열 이름 규칙"
+     },
+     {
+      "column": "고객유형",
+      "target": "customer_type",
+      "confidence": 1.0,
+      "reason": "열 이름 규칙"
+     },
+     {
+      "column": "지역",
+      "target": "region",
+      "confidence": 1.0,
+      "reason": "열 이름 규칙"
+     }
+    ],
+    "question_columns": [],
+    "constants": [],
+    "note": "규칙 기반 제안"
+   },
+   {
+    "source_id": "기기.csv#csv",
+    "target_table": "devices",
+    "columns": [
+     {
+      "column": "기기ID",
+      "target": "device_id",
+      "confidence": 1.0,
+      "reason": "열 이름 규칙"
+     },
+     {
+      "column": "집계월",
+      "target": "period",
+      "confidence": 1.0,
+      "reason": "열 이름 규칙"
+     },
+     {
+      "column": "출력매수",
+      "target": "prints",
+      "confidence": 1.0,
+      "reason": "열 이름 규칙"
+     },
+     {
+      "column": "고객코드",
+      "target": "customer_code",
+      "confidence": 1.0,
+      "reason": "열 이름 규칙"
+     },
+     {
+      "column": "설치위치",
+      "target": "location",
+      "confidence": 1.0,
+      "reason": "열 이름 규칙"
+     }
+    ],
+    "question_columns": [],
+    "constants": [],
+    "note": "규칙 기반 제안"
+   },
+   {
+    "source_id": "수신동의.csv#csv",
+    "target_table": "consent",
+    "columns": [
+     {
+      "column": "고객코드",
+      "target": "customer_code",
+      "confidence": 1.0,
+      "reason": "열 이름 규칙"
+     },
+     {
+      "column": "수신동의",
+      "target": "consent",
+      "confidence": 1.0,
+      "reason": "열 이름 규칙"
+     }
+    ],
+    "question_columns": [],
+    "constants": [],
+    "note": "규칙 기반 제안"
+   },
+   {
+    "source_id": "영업메모.csv#csv",
+    "target_table": "sales_memos",
+    "columns": [
+     {
+      "column": "고객코드",
+      "target": "customer_code",
+      "confidence": 1.0,
+      "reason": "열 이름 규칙"
+     },
+     {
+      "column": "방문일",
+      "target": "memo_date",
+      "confidence": 1.0,
+      "reason": "열 이름 규칙"
+     },
+     {
+      "column": "메모내용",
+      "target": "content",
+      "confidence": 0.7,
+      "reason": "열 이름 규칙"
+     }
+    ],
+    "question_columns": [],
+    "constants": [],
+    "note": "규칙 기반 제안"
+   },
+   {
+    "source_id": "응답.csv#csv",
+    "target_table": "responses",
+    "columns": [
+     {
+      "column": "회차",
+      "target": "round",
+      "confidence": 1.0,
+      "reason": "열 이름 규칙"
+     },
+     {
+      "column": "문항ID",
+      "target": "question_id",
+      "confidence": 1.0,
+      "reason": "열 이름 규칙"
+     },
+     {
+      "column": "응답",
+      "target": "answer",
+      "confidence": 1.0,
+      "reason": "열 이름 규칙"
+     },
+     {
+      "column": "고객코드",
+      "target": "customer_code",
+      "confidence": 1.0,
+      "reason": "열 이름 규칙"
+     },
+     {
+      "column": "고객유형",
+      "target": "customer_type",
+      "confidence": 1.0,
+      "reason": "열 이름 규칙"
+     },
+     {
+      "column": "채널",
+      "target": "channel",
+      "confidence": 1.0,
+      "reason": "열 이름 규칙"
+     },
+     {
+      "column": "발송일시",
+      "target": "sent_at",
+      "confidence": 1.0,
+      "reason": "열 이름 규칙"
+     },
+     {
+      "column": "응답일시",
+      "target": "responded_at",
+      "confidence": 1.0,
+      "reason": "열 이름 규칙"
+     },
+     {
+      "column": "소요시간",
+      "target": "duration_sec",
+      "confidence": 1.0,
+      "reason": "열 이름 규칙"
+     }
+    ],
+    "question_columns": [],
+    "constants": [],
+    "note": "규칙 기반 제안"
+   },
+   {
+    "source_id": "주문.csv#csv",
+    "target_table": "orders",
+    "columns": [
+     {
+      "column": "고객번호",
+      "target": "customer_code",
+      "confidence": 1.0,
+      "reason": "열 이름 규칙"
+     },
+     {
+      "column": "주문일자",
+      "target": "order_date",
+      "confidence": 1.0,
+      "reason": "열 이름 규칙"
+     },
+     {
+      "column": "품목",
+      "target": "item",
+      "confidence": 1.0,
+      "reason": "열 이름 규칙"
+     },
+     {
+      "column": "수량",
+      "target": "quantity",
+      "confidence": 1.0,
+      "reason": "열 이름 규칙"
+     },
+     {
+      "column": "금액",
+      "target": "amount",
+      "confidence": 1.0,
+      "reason": "열 이름 규칙"
+     }
+    ],
+    "question_columns": [],
+    "constants": [],
+    "note": "규칙 기반 제안"
+   }
+  ]
+ },
+ "m15": {
+  "tables": [
+   {
+    "source_id": "고객정보.csv#csv",
+    "target_table": "customers",
+    "columns": [
+     {
+      "column": "고객코드",
+      "target": "customer_code",
+      "confidence": 1.0,
+      "reason": "열 이름 규칙"
+     },
+     {
+      "column": "고객유형",
+      "target": "customer_type",
+      "confidence": 1.0,
+      "reason": "열 이름 규칙"
+     },
+     {
+      "column": "지역",
+      "target": "region",
+      "confidence": 1.0,
+      "reason": "열 이름 규칙"
+     }
+    ],
+    "question_columns": [],
+    "constants": [],
+    "note": "규칙 기반 제안"
+   },
+   {
+    "source_id": "기기.csv#csv",
+    "target_table": "devices",
+    "columns": [
+     {
+      "column": "기기ID",
+      "target": "device_id",
+      "confidence": 1.0,
+      "reason": "열 이름 규칙"
+     },
+     {
+      "column": "집계월",
+      "target": "period",
+      "confidence": 1.0,
+      "reason": "열 이름 규칙"
+     },
+     {
+      "column": "출력매수",
+      "target": "prints",
+      "confidence": 1.0,
+      "reason": "열 이름 규칙"
+     },
+     {
+      "column": "고객코드",
+      "target": "customer_code",
+      "confidence": 1.0,
+      "reason": "열 이름 규칙"
+     },
+     {
+      "column": "설치위치",
+      "target": "location",
+      "confidence": 1.0,
+      "reason": "열 이름 규칙"
+     }
+    ],
+    "question_columns": [],
+    "constants": [],
+    "note": "규칙 기반 제안"
+   },
+   {
+    "source_id": "수신동의.csv#csv",
+    "target_table": "consent",
+    "columns": [
+     {
+      "column": "고객코드",
+      "target": "customer_code",
+      "confidence": 1.0,
+      "reason": "열 이름 규칙"
+     },
+     {
+      "column": "수신동의",
+      "target": "consent",
+      "confidence": 1.0,
+      "reason": "열 이름 규칙"
+     }
+    ],
+    "question_columns": [],
+    "constants": [],
+    "note": "규칙 기반 제안"
+   },
+   {
+    "source_id": "영업메모.csv#csv",
+    "target_table": "sales_memos",
+    "columns": [
+     {
+      "column": "고객코드",
+      "target": "customer_code",
+      "confidence": 1.0,
+      "reason": "열 이름 규칙"
+     },
+     {
+      "column": "방문일",
+      "target": "memo_date",
+      "confidence": 1.0,
+      "reason": "열 이름 규칙"
+     },
+     {
+      "column": "메모내용",
+      "target": "content",
+      "confidence": 0.7,
+      "reason": "열 이름 규칙"
+     }
+    ],
+    "question_columns": [],
+    "constants": [],
+    "note": "규칙 기반 제안"
+   },
+   {
+    "source_id": "응답.csv#csv",
+    "target_table": "responses",
+    "columns": [
+     {
+      "column": "회차",
+      "target": "round",
+      "confidence": 1.0,
+      "reason": "열 이름 규칙"
+     },
+     {
+      "column": "문항ID",
+      "target": "question_id",
+      "confidence": 1.0,
+      "reason": "열 이름 규칙"
+     },
+     {
+      "column": "응답",
+      "target": "answer",
+      "confidence": 1.0,
+      "reason": "열 이름 규칙"
+     },
+     {
+      "column": "고객코드",
+      "target": "customer_code",
+      "confidence": 1.0,
+      "reason": "열 이름 규칙"
+     },
+     {
+      "column": "고객유형",
+      "target": "customer_type",
+      "confidence": 1.0,
+      "reason": "열 이름 규칙"
+     },
+     {
+      "column": "채널",
+      "target": "channel",
+      "confidence": 1.0,
+      "reason": "열 이름 규칙"
+     },
+     {
+      "column": "발송일시",
+      "target": "sent_at",
+      "confidence": 1.0,
+      "reason": "열 이름 규칙"
+     },
+     {
+      "column": "응답일시",
+      "target": "responded_at",
+      "confidence": 1.0,
+      "reason": "열 이름 규칙"
+     }
+    ],
+    "question_columns": [],
+    "constants": [],
+    "note": "규칙 기반 제안"
+   },
+   {
+    "source_id": "주문.csv#csv",
+    "target_table": "orders",
+    "columns": [
+     {
+      "column": "고객번호",
+      "target": "customer_code",
+      "confidence": 1.0,
+      "reason": "열 이름 규칙"
+     },
+     {
+      "column": "주문일자",
+      "target": "order_date",
+      "confidence": 1.0,
+      "reason": "열 이름 규칙"
+     },
+     {
+      "column": "품목",
+      "target": "item",
+      "confidence": 1.0,
+      "reason": "열 이름 규칙"
+     },
+     {
+      "column": "수량",
+      "target": "quantity",
+      "confidence": 1.0,
+      "reason": "열 이름 규칙"
+     },
+     {
+      "column": "금액",
+      "target": "amount",
+      "confidence": 1.0,
+      "reason": "열 이름 규칙"
+     }
+    ],
+    "question_columns": [],
+    "constants": [],
+    "note": "규칙 기반 제안"
+   }
+  ]
+ },
+ "defects": {
+  "tables": [
+   {
+    "source_id": "거래처마스터.xlsx#sheet:거래처",
+    "target_table": "customers",
+    "columns": [
+     {
+      "column": "코드",
+      "target": "customer_code",
+      "confidence": 1.0,
+      "reason": "열 이름 규칙"
+     },
+     {
+      "column": "업태",
+      "target": "customer_type",
+      "confidence": 1.0,
+      "reason": "열 이름 규칙"
+     },
+     {
+      "column": "지역",
+      "target": "region",
+      "confidence": 1.0,
+      "reason": "열 이름 규칙"
+     }
+    ],
+    "question_columns": [],
+    "constants": [],
+    "note": "규칙 기반 제안"
+   },
+   {
+    "source_id": "다음회차_선택지코드.csv#csv",
+    "target_table": "question_bank",
+    "columns": [
+     {
+      "column": "문항 번호",
+      "target": "question_id",
+      "confidence": 1.0,
+      "reason": "열 이름 규칙"
+     },
+     {
+      "column": "선택지",
+      "target": "option",
+      "confidence": 1.0,
+      "reason": "열 이름 규칙"
+     },
+     {
+      "column": "설문 ID",
+      "target": "survey",
+      "confidence": 1.0,
+      "reason": "열 이름 규칙"
+     },
+     {
+      "column": "문구",
+      "target": "text",
+      "confidence": 1.0,
+      "reason": "열 이름 규칙"
+     },
+     {
+      "column": "응답 유형",
+      "target": "qtype",
+      "confidence": 1.0,
+      "reason": "열 이름 규칙"
+     },
+     {
+      "column": "원인 코드",
+      "target": "cause_codes",
+      "confidence": 1.0,
+      "reason": "열 이름 규칙"
+     },
+     {
+      "column": "사실 원인 코드",
+      "target": "fact_code",
+      "confidence": 1.0,
+      "reason": "열 이름 규칙"
+     }
+    ],
+    "question_columns": [],
+    "constants": [],
+    "note": "규칙 기반 제안"
+   },
+   {
+    "source_id": "마케팅동의.csv#csv",
+    "target_table": "consent",
+    "columns": [
+     {
+      "column": "고객번호",
+      "target": "customer_code",
+      "confidence": 1.0,
+      "reason": "열 이름 규칙"
+     },
+     {
+      "column": "동의여부",
+      "target": "consent",
+      "confidence": 1.0,
+      "reason": "열 이름 규칙"
+     }
+    ],
+    "question_columns": [],
+    "constants": [],
+    "note": "규칙 기반 제안"
+   },
+   {
+    "source_id": "설문응답_가로형.xlsx#sheet:응답",
+    "target_table": "responses",
+    "columns": [
+     {
+      "column": "차수",
+      "target": "round",
+      "confidence": 1.0,
+      "reason": "열 이름 규칙"
+     },
+     {
+      "column": "거래처번호",
+      "target": "customer_code",
+      "confidence": 1.0,
+      "reason": "열 이름 규칙"
+     },
+     {
+      "column": "구분",
+      "target": "customer_type",
+      "confidence": 1.0,
+      "reason": "열 이름 규칙"
+     },
+     {
+      "column": "소요(초)",
+      "target": "duration_sec",
+      "confidence": 1.0,
+      "reason": "열 이름 규칙"
+     },
+     {
+      "column": "제출일",
+      "target": "responded_at",
+      "confidence": 0.7,
+      "reason": "열 이름 규칙"
+     }
+    ],
+    "question_columns": [
+     "Q1",
+     "Q2",
+     "Q3",
+     "Q4",
+     "Q5",
+     "Q9 의견"
+    ],
+    "constants": [],
+    "note": "규칙 기반 제안"
+   },
+   {
+    "source_id": "영업일지.csv#csv",
+    "target_table": "sales_memos",
+    "columns": [
+     {
+      "column": "내용",
+      "target": "content",
+      "confidence": 1.0,
+      "reason": "열 이름 규칙"
+     },
+     {
+      "column": "일자",
+      "target": "memo_date",
+      "confidence": 1.0,
+      "reason": "열 이름 규칙"
+     },
+     {
+      "column": "상호",
+      "target": "customer_code",
+      "confidence": 0.54,
+      "reason": "열 이름 규칙"
+     }
+    ],
+    "question_columns": [],
+    "constants": [],
+    "note": "규칙 기반 제안"
+   },
+   {
+    "source_id": "주문내역.csv#csv",
+    "target_table": "orders",
+    "columns": [
+     {
+      "column": "거래처 코드",
+      "target": "customer_code",
+      "confidence": 1.0,
+      "reason": "열 이름 규칙"
+     },
+     {
+      "column": "주문일",
+      "target": "order_date",
+      "confidence": 1.0,
+      "reason": "열 이름 규칙"
+     },
+     {
+      "column": "제품",
+      "target": "item",
+      "confidence": 1.0,
+      "reason": "열 이름 규칙"
+     },
+     {
+      "column": "공급가액",
+      "target": "amount",
+      "confidence": 1.0,
+      "reason": "열 이름 규칙"
+     },
+     {
+      "column": "수량(개)",
+      "target": "quantity",
+      "confidence": 0.7,
+      "reason": "열 이름 규칙"
+     }
+    ],
+    "question_columns": [],
+    "constants": [],
+    "note": "규칙 기반 제안"
+   },
+   {
+    "source_id": "출력기록.xlsx#sheet:출력",
+    "target_table": "devices",
+    "columns": [
+     {
+      "column": "기기번호",
+      "target": "device_id",
+      "confidence": 1.0,
+      "reason": "열 이름 규칙"
+     },
+     {
+      "column": "월",
+      "target": "period",
+      "confidence": 1.0,
+      "reason": "열 이름 규칙"
+     },
+     {
+      "column": "출력매수",
+      "target": "prints",
+      "confidence": 1.0,
+      "reason": "열 이름 규칙"
+     },
+     {
+      "column": "설치거래처",
+      "target": "customer_code",
+      "confidence": 1.0,
+      "reason": "열 이름 규칙"
+     }
+    ],
+    "question_columns": [],
+    "constants": [],
+    "note": "규칙 기반 제안"
+   },
+   {
+    "source_id": "현장응답_2차.csv#csv",
+    "target_table": "responses",
+    "columns": [
+     {
+      "column": "회차",
+      "target": "round",
+      "confidence": 1.0,
+      "reason": "열 이름 규칙"
+     },
+     {
+      "column": "문항ID",
+      "target": "question_id",
+      "confidence": 1.0,
+      "reason": "열 이름 규칙"
+     },
+     {
+      "column": "응답",
+      "target": "answer",
+      "confidence": 1.0,
+      "reason": "열 이름 규칙"
+     },
+     {
+      "column": "고객코드",
+      "target": "customer_code",
+      "confidence": 1.0,
+      "reason": "열 이름 규칙"
+     },
+     {
+      "column": "고객유형",
+      "target": "customer_type",
+      "confidence": 1.0,
+      "reason": "열 이름 규칙"
+     },
+     {
+      "column": "채널",
+      "target": "channel",
+      "confidence": 1.0,
+      "reason": "열 이름 규칙"
+     },
+     {
+      "column": "발송일시",
+      "target": "sent_at",
+      "confidence": 1.0,
+      "reason": "열 이름 규칙"
+     },
+     {
+      "column": "응답일시",
+      "target": "responded_at",
+      "confidence": 1.0,
+      "reason": "열 이름 규칙"
+     },
+     {
+      "column": "소요시간",
+      "target": "duration_sec",
+      "confidence": 1.0,
+      "reason": "열 이름 규칙"
+     },
+     {
+      "column": "응답 경로",
+      "target": "route",
+      "confidence": 1.0,
+      "reason": "열 이름 규칙"
+     },
+     {
+      "column": "선택지 순서",
+      "target": "option_order",
+      "confidence": 1.0,
+      "reason": "열 이름 규칙"
+     }
+    ],
+    "question_columns": [],
+    "constants": [],
+    "note": "규칙 기반 제안"
+   }
+  ]
+ },
+ "defects_single": {
+  "tables": [
+   {
+    "source_id": "거래처마스터.xlsx#sheet:거래처",
+    "target_table": "customers",
+    "columns": [
+     {
+      "column": "코드",
+      "target": "customer_code",
+      "confidence": 1.0,
+      "reason": "열 이름 규칙"
+     },
+     {
+      "column": "업태",
+      "target": "customer_type",
+      "confidence": 1.0,
+      "reason": "열 이름 규칙"
+     },
+     {
+      "column": "지역",
+      "target": "region",
+      "confidence": 1.0,
+      "reason": "열 이름 규칙"
+     }
+    ],
+    "question_columns": [],
+    "constants": [],
+    "note": "규칙 기반 제안"
+   },
+   {
+    "source_id": "마케팅동의.csv#csv",
+    "target_table": "consent",
+    "columns": [
+     {
+      "column": "고객번호",
+      "target": "customer_code",
+      "confidence": 1.0,
+      "reason": "열 이름 규칙"
+     },
+     {
+      "column": "동의여부",
+      "target": "consent",
+      "confidence": 1.0,
+      "reason": "열 이름 규칙"
+     }
+    ],
+    "question_columns": [],
+    "constants": [],
+    "note": "규칙 기반 제안"
+   },
+   {
+    "source_id": "설문응답_가로형.xlsx#sheet:응답",
+    "target_table": "responses",
+    "columns": [
+     {
+      "column": "차수",
+      "target": "round",
+      "confidence": 1.0,
+      "reason": "열 이름 규칙"
+     },
+     {
+      "column": "거래처번호",
+      "target": "customer_code",
+      "confidence": 1.0,
+      "reason": "열 이름 규칙"
+     },
+     {
+      "column": "구분",
+      "target": "customer_type",
+      "confidence": 1.0,
+      "reason": "열 이름 규칙"
+     },
+     {
+      "column": "소요(초)",
+      "target": "duration_sec",
+      "confidence": 1.0,
+      "reason": "열 이름 규칙"
+     },
+     {
+      "column": "제출일",
+      "target": "responded_at",
+      "confidence": 0.7,
+      "reason": "열 이름 규칙"
+     }
+    ],
+    "question_columns": [
+     "Q1",
+     "Q2",
+     "Q3",
+     "Q4",
+     "Q5",
+     "Q9 의견"
+    ],
+    "constants": [],
+    "note": "규칙 기반 제안"
+   },
+   {
+    "source_id": "영업일지.csv#csv",
+    "target_table": "sales_memos",
+    "columns": [
+     {
+      "column": "내용",
+      "target": "content",
+      "confidence": 1.0,
+      "reason": "열 이름 규칙"
+     },
+     {
+      "column": "일자",
+      "target": "memo_date",
+      "confidence": 1.0,
+      "reason": "열 이름 규칙"
+     },
+     {
+      "column": "상호",
+      "target": "customer_code",
+      "confidence": 0.54,
+      "reason": "열 이름 규칙"
+     }
+    ],
+    "question_columns": [],
+    "constants": [],
+    "note": "규칙 기반 제안"
+   },
+   {
+    "source_id": "주문내역.csv#csv",
+    "target_table": "orders",
+    "columns": [
+     {
+      "column": "거래처 코드",
+      "target": "customer_code",
+      "confidence": 1.0,
+      "reason": "열 이름 규칙"
+     },
+     {
+      "column": "주문일",
+      "target": "order_date",
+      "confidence": 1.0,
+      "reason": "열 이름 규칙"
+     },
+     {
+      "column": "제품",
+      "target": "item",
+      "confidence": 1.0,
+      "reason": "열 이름 규칙"
+     },
+     {
+      "column": "공급가액",
+      "target": "amount",
+      "confidence": 1.0,
+      "reason": "열 이름 규칙"
+     },
+     {
+      "column": "수량(개)",
+      "target": "quantity",
+      "confidence": 0.7,
+      "reason": "열 이름 규칙"
+     }
+    ],
+    "question_columns": [],
+    "constants": [],
+    "note": "규칙 기반 제안"
+   },
+   {
+    "source_id": "출력기록.xlsx#sheet:출력",
+    "target_table": "devices",
+    "columns": [
+     {
+      "column": "기기번호",
+      "target": "device_id",
+      "confidence": 1.0,
+      "reason": "열 이름 규칙"
+     },
+     {
+      "column": "월",
+      "target": "period",
+      "confidence": 1.0,
+      "reason": "열 이름 규칙"
+     },
+     {
+      "column": "출력매수",
+      "target": "prints",
+      "confidence": 1.0,
+      "reason": "열 이름 규칙"
+     },
+     {
+      "column": "설치거래처",
+      "target": "customer_code",
+      "confidence": 1.0,
+      "reason": "열 이름 규칙"
+     }
+    ],
+    "question_columns": [],
+    "constants": [],
+    "note": "규칙 기반 제안"
+   }
+  ]
+ },
+ "defects_survey": {
+  "tables": [
+   {
+    "source_id": "거래처마스터.xlsx#sheet:거래처",
+    "target_table": "customers",
+    "columns": [
+     {
+      "column": "코드",
+      "target": "customer_code",
+      "confidence": 1.0,
+      "reason": "열 이름 규칙"
+     },
+     {
+      "column": "업태",
+      "target": "customer_type",
+      "confidence": 1.0,
+      "reason": "열 이름 규칙"
+     },
+     {
+      "column": "지역",
+      "target": "region",
+      "confidence": 1.0,
+      "reason": "열 이름 규칙"
+     }
+    ],
+    "question_columns": [],
+    "constants": [],
+    "note": "규칙 기반 제안"
+   },
+   {
+    "source_id": "마케팅동의.csv#csv",
+    "target_table": "consent",
+    "columns": [
+     {
+      "column": "고객번호",
+      "target": "customer_code",
+      "confidence": 1.0,
+      "reason": "열 이름 규칙"
+     },
+     {
+      "column": "동의여부",
+      "target": "consent",
+      "confidence": 1.0,
+      "reason": "열 이름 규칙"
+     }
+    ],
+    "question_columns": [],
+    "constants": [],
+    "note": "규칙 기반 제안"
+   },
+   {
+    "source_id": "설문응답_가로형.xlsx#sheet:응답",
+    "target_table": "responses",
+    "columns": [
+     {
+      "column": "차수",
+      "target": "round",
+      "confidence": 1.0,
+      "reason": "열 이름 규칙"
+     },
+     {
+      "column": "거래처번호",
+      "target": "customer_code",
+      "confidence": 1.0,
+      "reason": "열 이름 규칙"
+     },
+     {
+      "column": "구분",
+      "target": "customer_type",
+      "confidence": 1.0,
+      "reason": "열 이름 규칙"
+     },
+     {
+      "column": "소요(초)",
+      "target": "duration_sec",
+      "confidence": 1.0,
+      "reason": "열 이름 규칙"
+     },
+     {
+      "column": "제출일",
+      "target": "responded_at",
+      "confidence": 0.7,
+      "reason": "열 이름 규칙"
+     }
+    ],
+    "question_columns": [
+     "Q1",
+     "Q2",
+     "Q3",
+     "Q4",
+     "Q5",
+     "Q9 의견"
+    ],
+    "constants": [],
+    "note": "규칙 기반 제안"
+   }
+  ]
+ }
+}

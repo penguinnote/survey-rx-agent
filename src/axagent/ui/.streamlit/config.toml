@@ -1,0 +1,63 @@
+# 담당자 화면(app.py)과 응답 화면(respond.py)이 같이 읽는 화면 설정. 앱 폴더에 두어 어느 폴더에서 띄워도 적용된다.
+# 색과 글꼴 값은 src/axagent/ui/theme.py의 COLORS와 같게 둔다(테스트가 맞는지 본다).
+
+[server]
+enableStaticServing = true            # static/fonts의 글꼴 파일을 앱이 직접 준다(본선장 인터넷 없음 대비)
+
+[theme]
+base = "light"
+primaryColor = "#0E7C8C"              # 흰 글자와 대비 확보
+backgroundColor = "#EDEFF2"
+secondaryBackgroundColor = "#F5F6F8"
+textColor = "#2E3238"
+linkColor = "#0E7C8C"
+borderColor = "#DDE1E6"
+dataframeBorderColor = "#E6E9EC"
+dataframeHeaderBackgroundColor = "#F5F6F8"
+redColor = "#E5484D"
+orangeColor = "#F2A33A"
+greenColor = "#21A86B"
+blueColor = "#18A2B8"
+grayColor = "#6F757D"
+redTextColor = "#C9333A"
+greenTextColor = "#0E7C8C"
+grayTextColor = "#6F757D"
+yellowBackgroundColor = "#FFF1CC"
+yellowTextColor = "#6B4400"
+font = "AppSans, sans-serif"
+headingFont = "AppSans, sans-serif"
+baseFontSize = 15
+baseFontWeight = 400
+headingFontSizes = ["2rem", "1.35rem", "1.05rem", "1rem", "0.95rem", "0.9rem"]
+headingFontWeights = [300, 400, 500, 500, 500, 500]
+metricValueFontSize = "2.2rem"
+metricValueFontWeight = 300
+baseRadius = "6px"
+paddingTop = "0.75rem"
+paddingBottom = "1rem"
+showSidebarBorder = false
+chartCategoricalColors = ["#18A2B8", "#21A86B", "#F2A33A", "#EE6B9E", "#9AA0A6", "#E5484D"]
+
+# 한 글꼴 이름(AppSans) 아래 Pretendard 가변 글꼴(모든 글자)과 Lato(라틴 범위)를 묶는다. 같은 글자는 뒤에 적은 Lato가 이긴다.
+[[theme.fontFaces]]
+family = "AppSans"
+url = "app/static/fonts/PretendardVariable.woff2"
+weight = "45 920"
+
+[[theme.fontFaces]]
+family = "AppSans"
+url = "app/static/fonts/lato-latin-300-normal.woff2"
+weight = "100 349"
+unicodeRange = "U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+2074, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD"
+
+[[theme.fontFaces]]
+family = "AppSans"
+url = "app/static/fonts/lato-latin-400-normal.woff2"
+weight = "350 599"
+unicodeRange = "U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+2074, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD"
+
+[[theme.fontFaces]]
+family = "AppSans"
+url = "app/static/fonts/lato-latin-700-normal.woff2"
+weight = "600 900"
+unicodeRange = "U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+2074, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD"

@@ -1,0 +1,8 @@
+/* 카드 스타일. key가 card- 로 시작하는 컨테이너(st-key-card-…)만 겨냥한다. Streamlit 내부 클래스 이름은 쓰지 않는다. */
+[class*="st-key-card-"] {
+  background: #FFFFFF;
+  border-radius: 6px;
+  border: 1px solid #DDE1E6;   /* 바탕 #EDEFF2와 흰 카드의 차이가 옅어 테두리와 그림자를 더함(11/21 3부 C) */
+  box-shadow: 0 1px 2px rgba(20, 24, 31, 0.08), 0 6px 18px rgba(20, 24, 31, 0.09);
+  padding: 18px 22px;
+}

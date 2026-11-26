@@ -1,0 +1,36 @@
+# 가상환경, 파이썬 캐시
+.venv/
+__pycache__/
+*.pyc
+*.egg-info/
+.pytest_cache/
+
+# 비밀값 (.env.example은 올림)
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+
+# 본선 제공 데이터와 실행 결과
+data/
+*.sqlite
+*.sqlite3
+
+# Claude 관련 파일
+CLAUDE.md
+.claude/
+
+# HWP 샘플
+tests/fixtures/hwp/
+
+# macOS
+.DS_Store
+
+# 시연 녹화 파일 (저장소에 올리지 않음)
+*.mov
+*.mp4
+*.m4v
+*.webm
+!docs/media/demo.mp4
+녹화/

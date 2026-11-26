@@ -1,0 +1,155 @@
+{
+ "note": "실제 모델 참고값 기록(scripts/make_reference.py). 가상 데이터 시험의 호출당 평균 시간만",
+ "sources": [
+  "data/api_test/20261120-104546_m12/llm.sqlite",
+  "data/api_test/20261120-113815_m14/llm.sqlite",
+  "data/api_test/20261120-161606_notice/llm.sqlite",
+  "data/api_test/20261120-165346_interview/llm.sqlite",
+  "data/api_test/20261120-215303_interview/llm.sqlite",
+  "data/e2e_real/e2e.sqlite"
+ ],
+ "by_task_model": [
+  {
+   "task": "actionplan",
+   "model": "gpt-5",
+   "s": 12.552,
+   "n": 1,
+   "path": "data/api_test/20261120-161606_notice/llm.sqlite",
+   "at": 1795158994.5720341
+  },
+  {
+   "task": "actionplan",
+   "model": "gpt-5-mini",
+   "s": 14.881,
+   "n": 1,
+   "path": "data/api_test/20261120-161606_notice/llm.sqlite",
+   "at": 1795158982.016376
+  },
+  {
+   "task": "card",
+   "model": "gpt-5-mini",
+   "s": 7.929666666666667,
+   "n": 3,
+   "path": "data/e2e_real/e2e.sqlite",
+   "at": 1795177132.147729
+  },
+  {
+   "task": "cause_coding",
+   "model": "gpt-5-mini",
+   "s": 24.754,
+   "n": 1,
+   "path": "data/e2e_real/e2e.sqlite",
+   "at": 1795176826.4930098
+  },
+  {
+   "task": "evaluate",
+   "model": "gpt-5-mini",
+   "s": 15.4295,
+   "n": 2,
+   "path": "data/e2e_real/e2e.sqlite",
+   "at": 1795177288.418916
+  },
+  {
+   "task": "interview",
+   "model": "gpt-5",
+   "s": 10.274571428571429,
+   "n": 7,
+   "path": "data/api_test/20261120-165346_interview/llm.sqlite",
+   "at": 1795161470.738445
+  },
+  {
+   "task": "interview",
+   "model": "gpt-5-mini",
+   "s": 2.47775,
+   "n": 4,
+   "path": "data/api_test/20261120-215303_interview/llm.sqlite",
+   "at": 1795179212.921393
+  },
+  {
+   "task": "knowledge",
+   "model": "gpt-5-mini",
+   "s": 9.414200000000001,
+   "n": 5,
+   "path": "data/e2e_real/e2e.sqlite",
+   "at": 1795176801.7011452
+  },
+  {
+   "task": "map",
+   "model": "gpt-5-mini",
+   "s": 37.565,
+   "n": 1,
+   "path": "data/e2e_real/e2e.sqlite",
+   "at": 1795176783.2090151
+  },
+  {
+   "task": "orchestrate",
+   "model": "gpt-5-mini",
+   "s": 33.713166666666666,
+   "n": 6,
+   "path": "data/e2e_real/e2e.sqlite",
+   "at": 1795176931.857018
+  },
+  {
+   "task": "prescribe",
+   "model": "gpt-5-mini",
+   "s": 19.414,
+   "n": 4,
+   "path": "data/e2e_real/e2e.sqlite",
+   "at": 1795177278.9926631
+  },
+  {
+   "task": "questionnaire",
+   "model": "gpt-5",
+   "s": 29.335,
+   "n": 2,
+   "path": "data/e2e_real/e2e.sqlite",
+   "at": 1795177401.1773381
+  },
+  {
+   "task": "questionnaire",
+   "model": "gpt-5-mini",
+   "s": 12.07,
+   "n": 5,
+   "path": "data/api_test/20261120-113815_m14/llm.sqlite",
+   "at": 1795142356.479566
+  },
+  {
+   "task": "review",
+   "model": "gpt-5",
+   "s": 79.766,
+   "n": 3,
+   "path": "data/e2e_real/e2e.sqlite",
+   "at": 1795177416.433546
+  },
+  {
+   "task": "review",
+   "model": "gpt-5-mini",
+   "s": 35.344,
+   "n": 1,
+   "path": "data/api_test/20261120-104546_m12/llm.sqlite",
+   "at": 1795139182.874775
+  }
+ ],
+ "by_model": [
+  {
+   "model": "gpt-5",
+   "s": 59.593599999999995,
+   "n": 5,
+   "path": "data/e2e_real/e2e.sqlite",
+   "at": 1795177416.433546
+  },
+  {
+   "model": "gpt-5-mini",
+   "s": 4.718375,
+   "n": 8,
+   "path": "data/api_test/20261120-215303_interview/llm.sqlite",
+   "at": 1795179222.257975
+  }
+ ],
+ "all": {
+  "s": 4.718375,
+  "n": 8,
+  "path": "data/api_test/20261120-215303_interview/llm.sqlite",
+  "at": 1795179222.257975
+ }
+}

@@ -1,0 +1,172 @@
+{
+ "items": [
+  {
+   "key": "camera_price",
+   "value": 120000,
+   "kind": "가정",
+   "source": "카메라 한 대 값(시연용 가정)",
+   "formula": "",
+   "affects": "객단가, 매출"
+  },
+  {
+   "key": "film_price",
+   "value": 15000,
+   "kind": "가정",
+   "source": "필름 한 팩 값(시연용 가정)",
+   "formula": "",
+   "affects": "객단가, 매출"
+  },
+  {
+   "key": "album_price",
+   "value": 15000,
+   "kind": "가정",
+   "source": "앨범·꾸미기 단가는 필름 한 팩 값과 같게 둠",
+   "formula": "필름 단가",
+   "affects": "객단가"
+  },
+  {
+   "key": "event_visits_weekly",
+   "value": 30000,
+   "kind": "가정",
+   "source": "행사장 주간 방문 수(시연용 가정)",
+   "formula": "",
+   "affects": "행사장 방문 수, 매출"
+  },
+  {
+   "key": "mall_visits_weekly",
+   "value": 8000,
+   "kind": "가정",
+   "source": "자사몰 주간 방문 수(시연용 가정)",
+   "formula": "",
+   "affects": "자사몰 방문 수, 매출"
+  },
+  {
+   "key": "conversion",
+   "value": 2.0,
+   "kind": "가정",
+   "source": "구매 전환율(시연용 가정)",
+   "formula": "",
+   "affects": "구매 전환율, 매출"
+  },
+  {
+   "key": "mix_camera",
+   "value": 50.0,
+   "kind": "가정",
+   "source": "구성 비중 카메라(시연용 가정)",
+   "formula": "카메라 : 필름 : 앨범 = 50 : 35 : 15",
+   "affects": "객단가"
+  },
+  {
+   "key": "mix_film",
+   "value": 35.0,
+   "kind": "가정",
+   "source": "같은 가정",
+   "formula": "",
+   "affects": "객단가, 필름 재구매율"
+  },
+  {
+   "key": "mix_album",
+   "value": 15.0,
+   "kind": "가정",
+   "source": "같은 가정",
+   "formula": "",
+   "affects": "객단가"
+  },
+  {
+   "key": "film_repeat",
+   "value": 50.0,
+   "kind": "가정",
+   "source": "보유자 필름 재구매율(시연용 가정)",
+   "formula": "",
+   "affects": "필름 재구매율"
+  },
+  {
+   "key": "effect_conversion",
+   "value": 0.12,
+   "kind": "가정",
+   "source": "캠페인 효과 · 구매 전환율 +12%",
+   "formula": "",
+   "affects": "구매 전환율, 매출"
+  },
+  {
+   "key": "effect_aov",
+   "value": 0.06,
+   "kind": "가정",
+   "source": "캠페인 효과 · 객단가 +6%(필름과 앨범·꾸미기 묶음 구매)",
+   "formula": "",
+   "affects": "객단가, 매출"
+  },
+  {
+   "key": "effect_repeat",
+   "value": 0.08,
+   "kind": "가정",
+   "source": "캠페인 효과 · 필름 재구매율 +8%p",
+   "formula": "",
+   "affects": "필름 재구매율"
+  },
+  {
+   "key": "effect_revenue",
+   "value": 0.1872,
+   "kind": "계산",
+   "source": "매출은 방문 수 × 전환율 × 객단가로 따라옴",
+   "formula": "1.12 × 1.06 − 1",
+   "affects": "매출"
+  },
+  {
+   "key": "weekly_cv_revenue",
+   "value": 0.072,
+   "kind": "가정",
+   "source": "주별 흔들림(변동계수). 기본 효과면 상승, 효과 절반이면 판단 불가가 되는 크기",
+   "formula": "",
+   "affects": "매출 판정"
+  },
+  {
+   "key": "weekly_cv_aov",
+   "value": 0.023,
+   "kind": "가정",
+   "source": "같은 기준",
+   "formula": "",
+   "affects": "객단가 판정"
+  },
+  {
+   "key": "weekly_cv_conversion",
+   "value": 0.046,
+   "kind": "가정",
+   "source": "같은 기준",
+   "formula": "",
+   "affects": "구매 전환율 판정"
+  },
+  {
+   "key": "weekly_cv_repeat",
+   "value": 0.056,
+   "kind": "가정",
+   "source": "같은 기준",
+   "formula": "",
+   "affects": "필름 재구매율 판정"
+  },
+  {
+   "key": "season",
+   "value": 0.03,
+   "kind": "가정",
+   "source": "두 접점 공통 연말 흐름. 0%, 8%, 16%로 바꿔도 판정이 같음(시험)",
+   "formula": "",
+   "affects": "없음(이중 차이)"
+  },
+  {
+   "key": "compare_base",
+   "value": "매출 0.85배, 객단가 0.97배, 전환율 1.04배, 재구매율 0.96배",
+   "kind": "가정",
+   "source": "비교 접점 자기 기준값(캠페인 접점과 규모와 구성이 조금 다른 판매처·오프라인 점포)",
+   "formula": "",
+   "affects": "비교 접점 전후 값(이중 차이에는 영향 없음)"
+  },
+  {
+   "key": "compare_scale",
+   "value": 1.0,
+   "kind": "계산",
+   "source": "비교 접점 규모는 캠페인 접점과 같게, 순변화는 변화율. 0.5배와 2배에서 판정이 같은지 시험",
+   "formula": "",
+   "affects": "없음"
+  }
+ ]
+}

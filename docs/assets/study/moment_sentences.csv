@@ -1,0 +1,142 @@
+문장 ID,글,순간,함께,나눔,종류
+S001,송년회 자리에서 친구들이랑 찍어서 한 장씩 나눠 주고 싶어요,M-PARTY,W-FRIEND,S-HAND,조각 조합
+S002,홈파티 하는 날 친구랑 찍자마자 나눠 가지고 싶어요,M-PARTY,W-FRIEND,S-HAND,조각 조합
+S003,연말 모임 끝나기 전에 친구랑 앨범 한 장을 채우고 싶어요,M-PARTY,W-FRIEND,S-DIARY,조각 조합
+S004,송년회 자리에서 절친이랑 포토카드처럼 꾸며서 스크랩할래요,M-PARTY,W-FRIEND,S-DIARY,조각 조합
+S005,연말 파티 때 절친이랑 인스타 스토리에 자랑할래요,M-PARTY,W-FRIEND,S-SNS,조각 조합
+S006,연말 모임 끝나기 전에 오랜 친구들과 SNS 스토리에 올릴 거예요,M-PARTY,W-FRIEND,S-SNS,조각 조합
+S007,망년회 때 오랜 친구들과 카드에 넣어서 함께 줄래요,M-PARTY,W-FRIEND,S-GIFT,조각 조합
+S008,연말 파티 때 동창들과 선물에 같이 넣어 주고 싶어요,M-PARTY,W-FRIEND,S-GIFT,조각 조합
+S009,홈파티 하는 날 동창들과 액자에 넣어 장식할래요,M-PARTY,W-FRIEND,S-WALL,조각 조합
+S010,망년회 때 친구들이랑 작은 액자에 넣어 두고 싶어요,M-PARTY,W-FRIEND,S-WALL,조각 조합
+S011,크리스마스 이브에 절친이랑 그 자리에서 나눠 갖고 싶어요,M-XMAS,W-FRIEND,S-HAND,조각 조합
+S012,성탄절 저녁에 오랜 친구들과 한 장씩 손에 쥐여 주고 싶어요,M-XMAS,W-FRIEND,S-HAND,조각 조합
+S013,크리스마스 아침에 오랜 친구들과 다이어리에 붙여 두고 싶어요,M-XMAS,W-FRIEND,S-DIARY,조각 조합
+S014,크리스마스 이브에 동창들과 다이어리 꾸미기에 쓸래요,M-XMAS,W-FRIEND,S-DIARY,조각 조합
+S015,트리 앞에서 동창들과 SNS에 같이 올리고 싶어요,M-XMAS,W-FRIEND,S-SNS,조각 조합
+S016,크리스마스 아침에 친구들이랑 찍고 피드에 올리려고요,M-XMAS,W-FRIEND,S-SNS,조각 조합
+S017,크리스마스에 친구들이랑 선물 상자에 한 장 넣고 싶어요,M-XMAS,W-FRIEND,S-GIFT,조각 조합
+S018,트리 앞에서 친구랑 편지에 붙여서 선물로 주고 싶어요,M-XMAS,W-FRIEND,S-GIFT,조각 조합
+S019,성탄절 저녁에 친구랑 냉장고에 붙여 둘 거예요,M-XMAS,W-FRIEND,S-WALL,조각 조합
+S020,크리스마스에 절친이랑 벽에 걸어 두고 싶어요,M-XMAS,W-FRIEND,S-WALL,조각 조합
+S021,바다 여행에서 동창들과 한 장씩 나눠주면 좋겠어요,M-TRIP,W-FRIEND,S-HAND,조각 조합
+S022,여행지 숙소에서 친구들이랑 찍어서 한 장씩 나눠 주고 싶어요,M-TRIP,W-FRIEND,S-HAND,조각 조합
+S023,연말 여행 가서 친구들이랑 앨범에 모아 두고 싶어요,M-TRIP,W-FRIEND,S-DIARY,조각 조합
+S024,바다 여행에서 친구랑 앨범 한 장을 채우고 싶어요,M-TRIP,W-FRIEND,S-DIARY,조각 조합
+S025,휴가 떠난 날 친구랑 인스타에 올리고 싶어요,M-TRIP,W-FRIEND,S-SNS,조각 조합
+S026,연말 여행 가서 절친이랑 인스타 스토리에 자랑할래요,M-TRIP,W-FRIEND,S-SNS,조각 조합
+S027,해돋이 보러 가서 절친이랑 편지 쓰면서 사진도 같이 주고 싶어요,M-TRIP,W-FRIEND,S-GIFT,조각 조합
+S028,휴가 떠난 날 오랜 친구들과 카드에 넣어서 함께 줄래요,M-TRIP,W-FRIEND,S-GIFT,조각 조합
+S029,여행지 숙소에서 오랜 친구들과 방 벽에 쭉 걸고 싶어요,M-TRIP,W-FRIEND,S-WALL,조각 조합
+S030,해돋이 보러 가서 동창들과 액자에 넣어 장식할래요,M-TRIP,W-FRIEND,S-WALL,조각 조합
+S031,트리 앞에서 연인과 한 장씩 나눠주면 좋겠어요,M-XMAS,W-LOVER,S-HAND,조각 조합
+S032,크리스마스 아침에 여자친구랑 찍어서 한 장씩 나눠 주고 싶어요,M-XMAS,W-LOVER,S-HAND,조각 조합
+S033,크리스마스에 여자친구랑 앨범에 모아 두고 싶어요,M-XMAS,W-LOVER,S-DIARY,조각 조합
+S034,트리 앞에서 남친이랑 앨범 한 장을 채우고 싶어요,M-XMAS,W-LOVER,S-DIARY,조각 조합
+S035,성탄절 저녁에 남친이랑 인스타에 올리고 싶어요,M-XMAS,W-LOVER,S-SNS,조각 조합
+S036,크리스마스에 애인이랑 인스타 스토리에 자랑할래요,M-XMAS,W-LOVER,S-SNS,조각 조합
+S037,크리스마스 이브에 애인이랑 편지 쓰면서 사진도 같이 주고 싶어요,M-XMAS,W-LOVER,S-GIFT,조각 조합
+S038,성탄절 저녁에 남자친구랑 카드에 넣어서 함께 줄래요,M-XMAS,W-LOVER,S-GIFT,조각 조합
+S039,크리스마스 아침에 남자친구랑 방 벽에 쭉 걸고 싶어요,M-XMAS,W-LOVER,S-WALL,조각 조합
+S040,크리스마스 이브에 연인과 액자에 넣어 장식할래요,M-XMAS,W-LOVER,S-WALL,조각 조합
+S041,휴가 떠난 날 남친이랑 찍자마자 나눠 가지고 싶어요,M-TRIP,W-LOVER,S-HAND,조각 조합
+S042,연말 여행 가서 애인이랑 그 자리에서 나눠 갖고 싶어요,M-TRIP,W-LOVER,S-HAND,조각 조합
+S043,해돋이 보러 가서 애인이랑 포토카드처럼 꾸며서 스크랩할래요,M-TRIP,W-LOVER,S-DIARY,조각 조합
+S044,휴가 떠난 날 남자친구랑 다이어리에 붙여 두고 싶어요,M-TRIP,W-LOVER,S-DIARY,조각 조합
+S045,여행지 숙소에서 남자친구랑 SNS 스토리에 올릴 거예요,M-TRIP,W-LOVER,S-SNS,조각 조합
+S046,해돋이 보러 가서 연인과 SNS에 같이 올리고 싶어요,M-TRIP,W-LOVER,S-SNS,조각 조합
+S047,바다 여행에서 연인과 선물에 같이 넣어 주고 싶어요,M-TRIP,W-LOVER,S-GIFT,조각 조합
+S048,여행지 숙소에서 여자친구랑 선물 상자에 한 장 넣고 싶어요,M-TRIP,W-LOVER,S-GIFT,조각 조합
+S049,연말 여행 가서 여자친구랑 작은 액자에 넣어 두고 싶어요,M-TRIP,W-LOVER,S-WALL,조각 조합
+S050,바다 여행에서 남친이랑 냉장고에 붙여 둘 거예요,M-TRIP,W-LOVER,S-WALL,조각 조합
+S051,망년회 때 남자친구랑 한 장씩 손에 쥐여 주고 싶어요,M-PARTY,W-LOVER,S-HAND,조각 조합
+S052,연말 파티 때 연인과 한 장씩 나눠주면 좋겠어요,M-PARTY,W-LOVER,S-HAND,조각 조합
+S053,홈파티 하는 날 연인과 다이어리 꾸미기에 쓸래요,M-PARTY,W-LOVER,S-DIARY,조각 조합
+S054,망년회 때 여자친구랑 앨범에 모아 두고 싶어요,M-PARTY,W-LOVER,S-DIARY,조각 조합
+S055,송년회 자리에서 여자친구랑 찍고 피드에 올리려고요,M-PARTY,W-LOVER,S-SNS,조각 조합
+S056,홈파티 하는 날 남친이랑 인스타에 올리고 싶어요,M-PARTY,W-LOVER,S-SNS,조각 조합
+S057,연말 모임 끝나기 전에 남친이랑 편지에 붙여서 선물로 주고 싶어요,M-PARTY,W-LOVER,S-GIFT,조각 조합
+S058,송년회 자리에서 애인이랑 편지 쓰면서 사진도 같이 주고 싶어요,M-PARTY,W-LOVER,S-GIFT,조각 조합
+S059,연말 파티 때 애인이랑 벽에 걸어 두고 싶어요,M-PARTY,W-LOVER,S-WALL,조각 조합
+S060,연말 모임 끝나기 전에 남자친구랑 방 벽에 쭉 걸고 싶어요,M-PARTY,W-LOVER,S-WALL,조각 조합
+S061,연말 식사 자리에서 부모님과 한 장씩 손에 쥐여 주고 싶어요,M-FAMILY,W-FAMILY,S-HAND,조각 조합
+S062,부모님 댁에 모였을 때 엄마랑 한 장씩 나눠주면 좋겠어요,M-FAMILY,W-FAMILY,S-HAND,조각 조합
+S063,명절처럼 다 모인 날 엄마랑 다이어리 꾸미기에 쓸래요,M-FAMILY,W-FAMILY,S-DIARY,조각 조합
+S064,연말 식사 자리에서 조카랑 앨범에 모아 두고 싶어요,M-FAMILY,W-FAMILY,S-DIARY,조각 조합
+S065,가족 모임 때 조카랑 찍고 피드에 올리려고요,M-FAMILY,W-FAMILY,S-SNS,조각 조합
+S066,명절처럼 다 모인 날 아이들이랑 인스타에 올리고 싶어요,M-FAMILY,W-FAMILY,S-SNS,조각 조합
+S067,집들이 하는 날 아이들이랑 편지에 붙여서 선물로 주고 싶어요,M-FAMILY,W-FAMILY,S-GIFT,조각 조합
+S068,가족 모임 때 딸이랑 편지 쓰면서 사진도 같이 주고 싶어요,M-FAMILY,W-FAMILY,S-GIFT,조각 조합
+S069,부모님 댁에 모였을 때 딸이랑 벽에 걸어 두고 싶어요,M-FAMILY,W-FAMILY,S-WALL,조각 조합
+S070,집들이 하는 날 부모님과 방 벽에 쭉 걸고 싶어요,M-FAMILY,W-FAMILY,S-WALL,조각 조합
+S071,크리스마스에 조카랑 찍어서 한 장씩 나눠 주고 싶어요,M-XMAS,W-FAMILY,S-HAND,조각 조합
+S072,트리 앞에서 아이들이랑 찍자마자 나눠 가지고 싶어요,M-XMAS,W-FAMILY,S-HAND,조각 조합
+S073,성탄절 저녁에 아이들이랑 앨범 한 장을 채우고 싶어요,M-XMAS,W-FAMILY,S-DIARY,조각 조합
+S074,크리스마스에 딸이랑 포토카드처럼 꾸며서 스크랩할래요,M-XMAS,W-FAMILY,S-DIARY,조각 조합
+S075,크리스마스 이브에 딸이랑 인스타 스토리에 자랑할래요,M-XMAS,W-FAMILY,S-SNS,조각 조합
+S076,성탄절 저녁에 부모님과 SNS 스토리에 올릴 거예요,M-XMAS,W-FAMILY,S-SNS,조각 조합
+S077,크리스마스 아침에 부모님과 카드에 넣어서 함께 줄래요,M-XMAS,W-FAMILY,S-GIFT,조각 조합
+S078,크리스마스 이브에 엄마랑 선물에 같이 넣어 주고 싶어요,M-XMAS,W-FAMILY,S-GIFT,조각 조합
+S079,트리 앞에서 엄마랑 액자에 넣어 장식할래요,M-XMAS,W-FAMILY,S-WALL,조각 조합
+S080,크리스마스 아침에 조카랑 작은 액자에 넣어 두고 싶어요,M-XMAS,W-FAMILY,S-WALL,조각 조합
+S081,해돋이 보러 가서 딸이랑 그 자리에서 나눠 갖고 싶어요,M-TRIP,W-FAMILY,S-HAND,조각 조합
+S082,휴가 떠난 날 부모님과 한 장씩 손에 쥐여 주고 싶어요,M-TRIP,W-FAMILY,S-HAND,조각 조합
+S083,여행지 숙소에서 부모님과 다이어리에 붙여 두고 싶어요,M-TRIP,W-FAMILY,S-DIARY,조각 조합
+S084,해돋이 보러 가서 엄마랑 다이어리 꾸미기에 쓸래요,M-TRIP,W-FAMILY,S-DIARY,조각 조합
+S085,바다 여행에서 엄마랑 SNS에 같이 올리고 싶어요,M-TRIP,W-FAMILY,S-SNS,조각 조합
+S086,여행지 숙소에서 조카랑 찍고 피드에 올리려고요,M-TRIP,W-FAMILY,S-SNS,조각 조합
+S087,연말 여행 가서 조카랑 선물 상자에 한 장 넣고 싶어요,M-TRIP,W-FAMILY,S-GIFT,조각 조합
+S088,바다 여행에서 아이들이랑 편지에 붙여서 선물로 주고 싶어요,M-TRIP,W-FAMILY,S-GIFT,조각 조합
+S089,휴가 떠난 날 아이들이랑 냉장고에 붙여 둘 거예요,M-TRIP,W-FAMILY,S-WALL,조각 조합
+S090,연말 여행 가서 딸이랑 벽에 걸어 두고 싶어요,M-TRIP,W-FAMILY,S-WALL,조각 조합
+S091,연말 파티 때 팀 사람들이랑 그 자리에서 나눠 갖고 싶어요,M-PARTY,W-WORK,S-HAND,조각 조합
+S092,연말 모임 끝나기 전에 직장 사람들과 한 장씩 손에 쥐여 주고 싶어요,M-PARTY,W-WORK,S-HAND,조각 조합
+S093,홈파티 하는 날 팀원들과 SNS에 같이 올리고 싶어요,M-PARTY,W-WORK,S-SNS,조각 조합
+S094,망년회 때 동료들과 찍고 피드에 올리려고요,M-PARTY,W-WORK,S-SNS,조각 조합
+S095,송년회 자리에서 동료들과 선물 상자에 한 장 넣고 싶어요,M-PARTY,W-WORK,S-GIFT,조각 조합
+S096,홈파티 하는 날 회사 동료들이랑 편지에 붙여서 선물로 주고 싶어요,M-PARTY,W-WORK,S-GIFT,조각 조합
+S097,연말 모임 끝나기 전에 회사 동료들이랑 냉장고에 붙여 둘 거예요,M-PARTY,W-WORK,S-WALL,조각 조합
+S098,송년회 자리에서 팀 사람들이랑 벽에 걸어 두고 싶어요,M-PARTY,W-WORK,S-WALL,조각 조합
+S099,연말 공연 때 팬 친구랑 찍자마자 나눠 가지고 싶어요,M-FAN,W-FAN,S-HAND,조각 조합
+S100,콘서트 끝나고 덕메랑 그 자리에서 나눠 갖고 싶어요,M-FAN,W-FAN,S-HAND,조각 조합
+S101,팬미팅 가는 날 덕메랑 포토카드처럼 꾸며서 스크랩할래요,M-FAN,W-FAN,S-DIARY,조각 조합
+S102,연말 공연 때 덕친들이랑 다이어리에 붙여 두고 싶어요,M-FAN,W-FAN,S-DIARY,조각 조합
+S103,팬 행사 줄 서면서 덕친들이랑 SNS 스토리에 올릴 거예요,M-FAN,W-FAN,S-SNS,조각 조합
+S104,팬미팅 가는 날 같은 팬 친구들과 SNS에 같이 올리고 싶어요,M-FAN,W-FAN,S-SNS,조각 조합
+S105,뮤지컬 보고 나서 같은 팬 친구들과 선물에 같이 넣어 주고 싶어요,M-FAN,W-FAN,S-GIFT,조각 조합
+S106,팬 행사 줄 서면서 같은 팬끼리 선물 상자에 한 장 넣고 싶어요,M-FAN,W-FAN,S-GIFT,조각 조합
+S107,콘서트 끝나고 같은 팬끼리 작은 액자에 넣어 두고 싶어요,M-FAN,W-FAN,S-WALL,조각 조합
+S108,뮤지컬 보고 나서 팬 친구랑 냉장고에 붙여 둘 거예요,M-FAN,W-FAN,S-WALL,조각 조합
+S109,올해는 회사 송년회에서 다 같이 찍고 한 장씩 나눠 가지려고요,M-PARTY,W-WORK,S-HAND,손으로 씀
+S110,가족 모임에서 친구처럼 지내는 사촌들이랑 찍어서 앨범에 넣고 싶어요,M-FAMILY,W-FAMILY,S-DIARY,손으로 씀
+S111,크리스마스에 아이가 산타 선물 뜯는 순간을 찍어 두고 싶어요,M-XMAS,W-FAMILY,없음,손으로 씀
+S112,연말에 친구 생일 겸 파티하면서 찍고 바로 선물로 주고 싶어요,M-PARTY,W-FRIEND,S-GIFT,손으로 씀
+S113,새해 첫날 일출 보면서 남편이랑 한 장 남기고 싶어요,M-TRIP,W-LOVER,없음,손으로 씀
+S114,콘서트 가서 덕질 친구들과 찍고 포카처럼 나눠 가질래요,M-FAN,W-FAN,S-HAND,손으로 씀
+S115,팀 회식 때 막내가 찍어서 다들 책상에 붙여 두면 좋겠어요,M-PARTY,W-WORK,S-WALL,손으로 씀
+S116,명절에 할머니 댁 모이면 사진 뽑아서 할머니께 드리고 싶어요,M-FAMILY,W-FAMILY,S-GIFT,손으로 씀
+S117,여자친구랑 크리스마스 데이트하면서 찍고 다이어리에 붙일래요,M-XMAS,W-LOVER,S-DIARY,손으로 씀
+S118,동창회 끝나고 다 같이 찍어서 단톡방 말고 실물로 나누고 싶어요,M-PARTY,W-FRIEND,S-HAND,손으로 씀
+S119,연말 여행에서 찍은 걸 친구 생일 편지에 끼워 주고 싶어요,M-TRIP,W-FRIEND,S-GIFT,손으로 씀
+S120,뮤지컬 끝나고 같이 본 언니랑 찍어서 티켓이랑 같이 보관할래요,M-FAN,W-FAN,S-DIARY,손으로 씀
+S121,트리 꾸미는 날 조카들이랑 찍어서 트리에 걸어 두고 싶어요,M-XMAS,W-FAMILY,S-WALL,손으로 씀
+S122,송년 모임에서 찍어서 인스타에도 올리고 한 장씩도 나눠요,M-PARTY,W-FRIEND,S-SNS,손으로 씀
+S123,연말에 부모님 결혼기념일이라 사진 찍어서 액자로 선물하고 싶어요,M-FAMILY,W-FAMILY,S-GIFT,손으로 씀
+S124,직장 동기들과 연말 파티에서 찍고 각자 하나씩 가져가요,M-PARTY,W-WORK,S-HAND,손으로 씀
+S125,팬미팅 끝나고 사진 꾸며서 다이어리에 붙이는 게 제일 좋아요,M-FAN,없음,S-DIARY,손으로 씀
+S126,바다 보러 가서 혼자라도 한 장 찍어 방에 걸고 싶어요,M-TRIP,없음,S-WALL,손으로 씀
+S127,크리스마스 홈파티에서 친구들 얼굴 찍어서 카드에 넣어 줄래요,M-XMAS,W-FRIEND,S-GIFT,손으로 씀
+S128,연말에는 그냥 친구들이랑 노는 거 찍고 싶어요,없음,W-FRIEND,없음,손으로 씀
+S129,아이 학예회 끝나고 가족끼리 모여 찍어서 냉장고에 붙여요,M-FAMILY,W-FAMILY,S-WALL,손으로 씀
+S130,연인과 여행지에서 찍고 편지랑 같이 선물할 거예요,M-TRIP,W-LOVER,S-GIFT,손으로 씀
+S131,공연 보러 온 팬들끼리 찍어서 SNS에 올려요,M-FAN,W-FAN,S-SNS,손으로 씀
+S132,엄마 생신이 연말이라 가족사진 찍어 선물로 드리고 싶어요,M-FAMILY,W-FAMILY,S-GIFT,손으로 씀
+S133,동료들과 송년회에서 찍어 사무실 벽에 붙여 두려고요,M-PARTY,W-WORK,S-WALL,손으로 씀
+S134,우리 강아지한테 산타 모자 씌우고 찍어서 냉장고에 붙이고 싶어요,NEW-PET,NEW-PET,S-WALL,새 묶음 후보
+S135,고양이랑 연말에 집에서 찍은 사진을 다이어리에 붙일래요,NEW-PET,NEW-PET,S-DIARY,새 묶음 후보
+S136,반려견이랑 눈 오는 날 산책하면서 한 장 남기고 싶어요,NEW-PET,NEW-PET,없음,새 묶음 후보
+S137,연말에 반려묘 사진 찍어서 인스타에 올릴래요,NEW-PET,NEW-PET,S-SNS,새 묶음 후보
+S138,강아지 생일이 연말이라 찍어서 액자에 넣어 두고 싶어요,NEW-PET,NEW-PET,S-WALL,새 묶음 후보
+S139,우리 집 고양이 연말 사진 찍어서 가족들한테 한 장씩 나눠 줄래요,NEW-PET,NEW-PET,S-HAND,새 묶음 후보
+S140,반려동물이랑 송구영신 사진 찍어 두고 싶어요,NEW-PET,NEW-PET,없음,새 묶음 후보
+S141,강아지 옷 입혀서 찍고 앨범에 모으고 싶어요,NEW-PET,NEW-PET,S-DIARY,새 묶음 후보

@@ -1,0 +1,39 @@
+[project]
+name = "axagent"
+version = "0.1.0"
+description = "설문을 고객별 매출 처방으로 바꾸는 AI 에이전트 (공개 시연판, 가상 자료)"
+requires-python = ">=3.11"
+dependencies = [
+    "pydantic>=2.7",
+    "python-dotenv>=1.0",
+    "openpyxl>=3.1",
+    "python-docx>=1.1",
+    "python-pptx>=1.0",
+    "pypdf>=4.0",
+    "pdfplumber>=0.11",
+]
+
+[project.optional-dependencies]
+openai = ["openai>=2.0"]
+anthropic = ["anthropic>=1.0"]
+agents = ["openai-agents>=0.25"]
+all = ["openai>=2.0", "anthropic>=1.0", "openai-agents>=0.25"]
+hwp = ["pyhwp>=0.1b15", "six>=1.16"]
+xls = ["xlrd>=2.0"]        # 엑셀 옛 형식(.xls) 읽기
+pdf = ["reportlab>=4.0"]    # 본선 조사 모드 역할별 PDF와 캠페인 브리프(무거운 의존성 없이 도형으로)
+ui = ["streamlit>=1.67", "plotly>=5.24"]
+dev = ["pytest>=8"]
+
+[project.scripts]
+axagent = "axagent.cli:main"
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
