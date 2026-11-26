@@ -1,5 +1,5 @@
 """크기 시험 (11/20). 큰 가상 데이터(scripts/fake_large.py)로 처음부터 끝까지 돌리고 단계마다 걸린 시간과 화면마다 처음 뜨는
-시간을 잰다. 시연용 가상 LLM이라 비용 0. 모델 호출 시간은 들어 있지 않다(실제 모델 시간은 docs/당일운영.md 예상표).
+시간을 잰다. 시연용 가상 LLM이라 비용 0. 모델 호출 시간은 들어 있지 않다(실제 모델 시간은 운영 메모 예상표).
 
     .venv/bin/python scripts/scale_test.py                  # data/scale_test/ 아래에 데이터, DB, 보고서(scale_report.md)
 """

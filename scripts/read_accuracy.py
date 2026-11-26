@@ -2,7 +2,7 @@
 글자 단위로 비교한다. 원본 보관본의 해시가 원본과 같은지도 본다. 실제 회사 자료는 쓰지 않는다.
 
     .venv/bin/python scripts/read_accuracy.py                 # 표를 화면에
-    .venv/bin/python scripts/read_accuracy.py --out docs/파일읽기_정확도.md
+    .venv/bin/python scripts/read_accuracy.py --out docs/archive/파일읽기_정확도.md
 """
 
 from __future__ import annotations

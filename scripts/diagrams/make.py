@@ -96,7 +96,7 @@ def A(*pts, head=True) -> Arrow:
     return Arrow(list(pts), head)
 
 
-# --------------------------------------------------------------------------- 그림 정의 (내용은 저장소 코드와 docs/발표_근거.md 기준)
+# --------------------------------------------------------------------------- 그림 정의 (내용은 저장소 코드와 실행 기록 기준)
 
 
 def d01() -> Diagram:
@@ -112,7 +112,7 @@ def d01() -> Diagram:
               A((state.cx, frame.y + frame.h), state.t()), A(state.l(-30), (human.x + human.w, state.cy - 30)),
               A((human.x + human.w, state.cy + 30), state.l(30)), A(human.l(), ui.r())]
     return Diagram("01_전체구조", "전체 구조", "입력에서 화면까지 층과 경계 층, 사람 승인 위치",
-                   "src/axagent/pipelines/survey.py, src/axagent/boundary/, src/axagent/llm/, src/axagent/state/, docs/발표_근거.md §1·§4",
+                   "src/axagent/pipelines/survey.py, src/axagent/boundary/, src/axagent/llm/, src/axagent/state/, 실행 기록 §1·§4",
                    [inp, read, ana, frame, agent, state, human, ui], arrows)
 
 
@@ -137,7 +137,7 @@ def d02() -> Diagram:
           A(s[0].b(), hm[0].t(), head=False), A(s[2].b(), hm[1].t(), head=False),
           A(s[4].b(), hm[2].t(), head=False), A(s[6].b(), hm[3].t(), head=False), A(hm[3].l(), hm[4].r())]
     return Diagram("02_한회차흐름", "한 회차 흐름", "일곱 단계와 사람 확인 지점. 처방 실행 승인 ② 다음에 다음 설문 배포 승인 ①",
-                   "src/axagent/pipelines/survey.py build_pipeline(actionplan 다음 questionnaire), docs/발표_근거.md §1", s + hm, ar)
+                   "src/axagent/pipelines/survey.py build_pipeline(actionplan 다음 questionnaire), 실행 기록 §1", s + hm, ar)
 
 
 def d03() -> Diagram:
@@ -158,7 +158,7 @@ def d03() -> Diagram:
     labels = [Label(1430, 270, "다시 조사", anchor="start"), Label(940, 300, "처방 다시", anchor="middle"),
               Label(1290, 565, "처방 확정", anchor="middle")]
     return Diagram("03_회차사이갱신", "회차 사이 갱신", "새 소식부터 할 일·알림·작은 승인 카드까지, 다른 에이전트에게 넘기기",
-                   "src/axagent/pipelines/update.py, src/axagent/track/update.py, src/axagent/track/handoff.py, docs/발표_근거.md §20·§22",
+                   "src/axagent/pipelines/update.py, src/axagent/track/update.py, src/axagent/track/handoff.py, 실행 기록 §20·§22",
                    [news, num, pick, agent, orch, rx, todo, card], ar, labels)
 
 
@@ -177,7 +177,7 @@ def d04() -> Diagram:
           A(meas.l(), case.r()), A(case.l(), sp.r()), A(sp.l(), rank.r()), A(rank.t(), ap.b()),
           A(case.b(), (case.cx, wide.cy), wide.r()), A(wide.l(), (rank.cx, wide.cy), rank.b())]
     return Diagram("04_순환과학습", "순환과 학습", "승인한 처방이 실행 기록과 측정을 거쳐 다음 처방의 성공 가능성과 후보로 돌아오는 길",
-                   "src/axagent/track/loop.py, src/axagent/decide/prescribe.py(case_stats, candidate_set), docs/발표_근거.md §24·§26",
+                   "src/axagent/track/loop.py, src/axagent/decide/prescribe.py(case_stats, candidate_set), 실행 기록 §24·§26",
                    [ap, todo, done, rec, meas, case, sp, rank, wide], ar)
 
 
@@ -194,7 +194,7 @@ def d05() -> Diagram:
     ar = [A(upd.r(), orch.l()), A(upd.b(), (upd.cx, rx.cy), rx.l()), A(orch.b(), rx.t()), A(rx.r(), rev.l()),
           A(rev.r(), ap.l()), A(mkt.l(), orch.r()), A(mkt.r(), brief.l()), A(plan.r(), acts.l()), A(acts.t(), rx.b())]
     return Diagram("05_에이전트끼리넘기기", "에이전트끼리 넘기기", "갱신·오케스트레이터·처방·검토·기획 연결·시장 사례·방문 브리핑 사이에 넘기는 것",
-                   "src/axagent/track/handoff.py, src/axagent/decide/planlink.py, src/axagent/cases/, src/axagent/brief/visit.py, docs/발표_근거.md §22",
+                   "src/axagent/track/handoff.py, src/axagent/decide/planlink.py, src/axagent/cases/, src/axagent/brief/visit.py, 실행 기록 §22",
                    [upd, orch, rx, rev, ap, mkt, brief, plan, acts], ar)
 
 
@@ -233,7 +233,7 @@ def d07() -> Diagram:
         boxes.append(B(f"a{i}", 470, y, 540, 92, "ai", ai))
         boxes.append(B(f"c{i}", 1050, y, 540, 92, "code", code))
     return Diagram("07_AI와코드의역할", "AI와 코드의 역할", "단계마다 AI가 판단하는 일과 코드가 계산·검사하는 일",
-                   "docs/발표_근거.md §2, src/axagent/decide/, src/axagent/coding/cause.py", boxes, [], labels)
+                   "실행 기록 §2, src/axagent/decide/, src/axagent/coding/cause.py", boxes, [], labels)
 
 
 def d08() -> Diagram:
@@ -254,7 +254,7 @@ def d08() -> Diagram:
           A((tx, q.cy), q.l()), A((tx, n.cy), n.l()), A((tx, ban.cy), ban.l()), A((tx, own.cy), own.l()),
           A(call.b(-120), (call.cx - 120, fb.y)), A(call.b(80), (call.cx + 80, rv.y))]
     return Diagram("08_안전장치", "안전장치", "모델 호출 하나를 가운데 두고 나가기 전 검사와 돌아온 뒤 검사, 실패하면 규칙 대체",
-                   "src/axagent/boundary/(masker, guard, quoting), src/axagent/llm/(budget, client), src/axagent/review/safeguards.py, docs/발표_근거.md §4",
+                   "src/axagent/boundary/(masker, guard, quoting), src/axagent/llm/(budget, client), src/axagent/review/safeguards.py, 실행 기록 §4",
                    [call, mask, cost, cache, q, n, ban, own, fb, rv], ar)
 
 
@@ -273,7 +273,7 @@ def d09() -> Diagram:
     ar = [A(f.r(), rd.l()), A(rd.r(-20), rule.l()), A(rule.r(), tpl.l()), A(rule.b(), ai.t()), A(ai.r(), hm.l()),
           A(hm.b(), std.t()), A(std.l(), voc.r()), A(voc.l(), mode.r()), A(mode.l(), hm2.r())]
     return Diagram("09_자료가표준표가되기까지", "자료가 표준 표가 되기까지", "여러 형식의 파일이 읽기, 열 매핑, 사람 확인을 거쳐 표준 표와 데이터 모드가 되는 길",
-                   "src/axagent/ingest/(readers, mapping, standard, profile), src/axagent/track/templates.py, docs/발표_근거.md §1",
+                   "src/axagent/ingest/(readers, mapping, standard, profile), src/axagent/track/templates.py, 실행 기록 §1",
                    [f, rd, rule, ai, tpl, hm, std, voc, mode, hm2], ar)
 
 
@@ -291,7 +291,7 @@ def d10() -> Diagram:
           A((tools.x, agent.cy + 30), agent.r(30)), A(agent.b(), chk.t()), A(chk.l(), ap.r()), A(ap.l(), acts.r()),
           A(acts.b(), nxt.t())]
     return Diagram("10_기획안연결", "기획안 연결", "사람이 쓴 기획안에 맞는 원인과 거래처를 붙여 액션 목록과 다음 처방 후보로",
-                   "src/axagent/decide/planlink.py, src/axagent/pipelines/plan.py, docs/발표_근거.md §20",
+                   "src/axagent/decide/planlink.py, src/axagent/pipelines/plan.py, 실행 기록 §20",
                    [plan, mask, agent, tools, chk, ap, acts, nxt], ar)
 
 
@@ -311,7 +311,7 @@ def d11() -> Diagram:
           A(cand.l(), ap.r()), A(ap.l(), acts.r()), A(ev.b(), (ev.cx, show.cy), show.r())]
     return Diagram("11_고객노하우", "고객 노하우", "처방 없이 스스로 회복한 거래처의 방법을 설문으로 묻고 다음 처방의 근거와 액션 후보로",
                    "src/axagent/cases/knowhow.py, src/axagent/pipelines/survey.py(questionnaire, breakthrough), "
-                   "src/axagent/pipelines/plan.py, docs/발표_근거.md §28",
+                   "src/axagent/pipelines/plan.py, 실행 기록 §28",
                    [find, filt, ask, read, ev, cand, ap, acts, show], ar)
 
 

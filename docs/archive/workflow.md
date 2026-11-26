@@ -2,7 +2,7 @@
 
 Cowork 화이트보드에서 확정한 설계를 옮긴 문서다. 11/18 결정을 반영했다.
 확정 사항은 [decisions.md](decisions.md), 평가 방법은 [evaluation.md](evaluation.md), 상황별 예시는 [scenarios.md](scenarios.md), 구현 순서는 [build-checklist.md](build-checklist.md)에 있다.
-기준값은 [assets/thresholds.csv](assets/thresholds.csv)(설정값 표), 가정값은 [assets/assumptions.csv](assets/assumptions.csv)(가정값 표)에 둔다.
+기준값은 [assets/thresholds.csv](../assets/thresholds.csv)(설정값 표), 가정값은 [assets/assumptions.csv](../assets/assumptions.csv)(가정값 표)에 둔다.
 
 ## 담당 표기
 
@@ -33,7 +33,7 @@ Cowork 화이트보드에서 확정한 설계를 옮긴 문서다. 11/18 결정�
 
 ## 레버
 
-액션마다 레버를 하나씩 연결한다. 목록은 [assets/levers.csv](assets/levers.csv)에 둔다.
+액션마다 레버를 하나씩 연결한다. 목록은 [assets/levers.csv](../assets/levers.csv)에 둔다.
 개인 고객 주문은 품목으로 나눈다. 필름은 L1, 인화는 L2에 연결한다.
 
 1. 개인 필름 재구매

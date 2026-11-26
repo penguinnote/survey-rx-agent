@@ -1,7 +1,7 @@
 # 본선 평가 방법
 
 본선에서 결과를 어떻게 재고 보여 줄지 정리한 문서다. 11/18 결정을 반영했다.
-흐름은 [workflow.md](workflow.md), 기준값은 [decisions.md](decisions.md)와 [assets/thresholds.csv](assets/thresholds.csv)에 있다.
+흐름은 [workflow.md](workflow.md), 기준값은 [decisions.md](decisions.md)와 [assets/thresholds.csv](../assets/thresholds.csv)에 있다.
 
 ## 데이터 사용 원칙
 

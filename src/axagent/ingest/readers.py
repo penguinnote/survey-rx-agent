@@ -37,7 +37,7 @@ from datetime import date, datetime
 from datetime import time as dtime
 from pathlib import Path
 
-HWP_SETUP_DOC = "docs/setup-hwp.md"
+HWP_SETUP_DOC = "docs/archive/setup-hwp.md"
 OLE_MAGIC = b"\xd0\xcf\x11\xe0\xa1\xb1\x1a\xe1"
 ZIP_MAGIC = b"PK\x03\x04"
 

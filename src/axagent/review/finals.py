@@ -4,11 +4,11 @@
     axagent coding-sheet <실행 ID> --import 파일.xlsx               사람이 채운 시트 읽기(일치율, 카파, 코드별 어긋남)
     axagent finals-metrics <실행 ID> [--out 본선_측정.md]           측정 표(.md)와 같은 이름의 .json
 
-숫자는 모두 코드가 센다. 모델을 부르지 않는다. 정의는 docs/evaluation.md '본선 측정 도구' 절.
+숫자는 모두 코드가 센다. 모델을 부르지 않는다. 정의는 docs/archive/evaluation.md '본선 측정 도구' 절.
 - 코딩 시트: 원인 코딩 결과(자유응답, 영업 메모)를 첫 원인 코드(없으면 '없음')와 고객 유형으로 층화해 N건(설정값 '본선 코딩 표본 수').
   원문과 원인 코드표만 보이고 모델 코드는 실행 DB(finals_coding_key)에만 둔다. 둘째 시트는 오케스트레이터의 처방 확정 판정
   표본(설정값 '본선 처방 확정 판정 표본 수'). 코드 판정은 숨기고 근거만 보인다.
-- 판정 기준: docs/본선_판정기준.md의 표. 측정 표에 그 파일의 마지막 커밋 시각과 실행 시각을 함께 적는다.
+- 판정 기준: docs/archive/본선_판정기준.md의 표. 측정 표에 그 파일의 마지막 커밋 시각과 실행 시각을 함께 적는다.
 """
 
 from __future__ import annotations
@@ -22,7 +22,7 @@ from pathlib import Path
 from typing import Any
 
 ROOT = Path(__file__).resolve().parents[3]
-CRITERIA = ROOT / "docs" / "본선_판정기준.md"
+CRITERIA = ROOT / "docs" / "archive" / "본선_판정기준.md"
 N_KEY = "본선 코딩 표본 수"
 RX_KEY = "본선 처방 확정 판정 표본 수"
 NONE = "없음"

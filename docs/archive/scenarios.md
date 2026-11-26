@@ -2,7 +2,7 @@
 
 나중에 테스트 케이스로 쓰기 위해 입력과 기대 결과로 나눠 적었다.
 화이트보드에 없던 전제는 끝에 (가정)을 붙였다. 테스트로 옮길 때 실제 값으로 바꾼다.
-단계 번호는 [workflow.md](workflow.md), D 번호는 [decisions.md](decisions.md)를 따른다. 기준값은 [assets/thresholds.csv](assets/thresholds.csv)의 기본값으로 적었다.
+단계 번호는 [workflow.md](workflow.md), D 번호는 [decisions.md](decisions.md)를 따른다. 기준값은 [assets/thresholds.csv](../assets/thresholds.csv)의 기본값으로 적었다.
 
 ## 목록
 

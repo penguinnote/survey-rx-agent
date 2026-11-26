@@ -1,4 +1,4 @@
-"""26부: Olist로 업종 흐름 뺀 변화 신호 검증 (모델 없음). 판정 기준은 docs/백테스트_Olist.md '26부'에 돌리기 전에 적었다.
+"""26부: Olist로 업종 흐름 뺀 변화 신호 검증 (모델 없음). 판정 기준은 docs/archive/백테스트_Olist.md '26부'에 돌리기 전에 적었다.
 
     .venv/bin/python scripts/olist_sector_signal.py <Olist 실행 DB 복사본> [--olist data/olist]
 

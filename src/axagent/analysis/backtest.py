@@ -234,7 +234,7 @@ def select_candidate(F: _Feats, codes: list[str], types: dict[str, str], T: date
                      fit_cut=str(T1), label_window=f"{T1} ~ {rk.shift(rk.month(T), -1)}")
     # 한 구간 앞(새 위험 점수를 확인 구간에서 맞혀 보려고 맞추는 곳)은 codes 전체. 대상 조건은 성능을 재는 곳(확인 구간, 평가)에만 건다.
     # 여기는 가중치를 맞추는 학습 자료라 넓게 둔다. 걸면 학습용 거래처가 Olist 13곳, 규모 시험 0곳이 되어 새 위험 점수를 비교할 수
-    # 없다(11/22 16부 결정 1로 확정, docs/백테스트_Olist.md '확정')
+    # 없다(11/22 16부 결정 1로 확정, docs/archive/백테스트_Olist.md '확정')
     lab2 = rk.drop_labels(sales, codes, types, T2, eval_months, drop, end_month=rk.shift(rk.month(T1), -1))
     c2 = sorted(lab2["labels"])
     a2, _ = F.adj(T2, c2, types)

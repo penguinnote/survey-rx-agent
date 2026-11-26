@@ -728,7 +728,7 @@ def analyze(ctx: Context) -> StepResult:
     extra = None
     from axagent.sectors import enabled as sectors_on
 
-    # 26부: Olist 검증에서 '효과 없음'(docs/백테스트_Olist.md)이라 기본은 위험 점수에 넣지 않고 화면 정보로만 보인다.
+    # 26부: Olist 검증에서 '효과 없음'(docs/archive/백테스트_Olist.md)이라 기본은 위험 점수에 넣지 않고 화면 정보로만 보인다.
     # 실행 설정 sector_signal_in_score가 참일 때만 넣는다(본선 실데이터로 다시 검증해 효과가 있을 때)
     if sectors_on(ctx.config) and ctx.config.get("sector_signal_in_score") and ctx.get("sector_adjusted"):
         extra = {c: {"signal": a["signal"], "reason": (f"업종 흐름 뺀 변화 {a['adjusted'] * 100:+.0f}% ({a['basis']}"

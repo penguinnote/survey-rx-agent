@@ -1,7 +1,7 @@
 # 확정 사항 D1~D5
 
 Cowork 화이트보드에서 확정한 결정이다. 11/18 결정을 반영했다. 흐름 전체는 [workflow.md](workflow.md)에 있다.
-숫자 기준은 [assets/thresholds.csv](assets/thresholds.csv)(설정값 표)에도 같은 값으로 둔다.
+숫자 기준은 [assets/thresholds.csv](../assets/thresholds.csv)(설정값 표)에도 같은 값으로 둔다.
 
 ## D1 설문 생성 주도
 
